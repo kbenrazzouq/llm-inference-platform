@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Logs
+*.log
+
+# Poids des modèles
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# Fichiers temporaires
+.DS_Store
+quality/**/samples_*.jsonl
