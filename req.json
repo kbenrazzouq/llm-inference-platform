@@ -1,0 +1,7 @@
+{
+	"model": "qwen",
+	"messages": [
+		{"role": "user", "content": "Bonjour, presente-toi en une phrase."}
+	],
+	"max_tokens": 60
+}
