@@ -24,3 +24,9 @@ models/
 *.log
 __pycache__/
 .env
+
+models/
+*.gguf
+*.log
+__pycache__/
+.env
