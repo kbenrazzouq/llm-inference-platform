@@ -18,3 +18,9 @@ venv/
 # Fichiers temporaires
 .DS_Store
 quality/**/samples_*.jsonl
+
+models/
+*.gguf
+*.log
+__pycache__/
+.env
